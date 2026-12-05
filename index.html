@@ -90,30 +90,45 @@
 
     <script>
 
-        let scoreEquipe1 = 0;
-        let scoreEquipe2 = 0;
+// 1. Récupération des scores enregistrés
 
-        function modifierScore(equipe, valeur) {
+let scoreEquipe1 = Number(localStorage.getItem("score1")) || 0;
+let scoreEquipe2 = Number(localStorage.getItem("score2")) || 0;
 
-            if (equipe === 1) {
-                scoreEquipe1 = scoreEquipe1 + valeur;
 
-                document.getElementById("score1").textContent = scoreEquipe1;
-            }
+// 2. Affichage des scores au chargement de la page
 
-            if (equipe === 2) {
-                scoreEquipe2 = scoreEquipe2 + valeur;
+document.getElementById("score1").textContent = scoreEquipe1;
+document.getElementById("score2").textContent = scoreEquipe2;
 
-                document.getElementById("score2").textContent = scoreEquipe2;
-            }
 
-        }
+// 3. Fonction permettant de modifier un score
+
+function modifierScore(equipe, valeur) {
+
+    if (equipe === 1) {
+
+        scoreEquipe1 = scoreEquipe1 + valeur;
+
+        document.getElementById("score1").textContent = scoreEquipe1;
+
+        localStorage.setItem("score1", scoreEquipe1);
+
+    }
+
+    if (equipe === 2) {
+
+        scoreEquipe2 = scoreEquipe2 + valeur;
+
+        document.getElementById("score2").textContent = scoreEquipe2;
+
+        localStorage.setItem("score2", scoreEquipe2);
+
+    }
+
+}
 
     </script>
-
-</body>
-</html>
-    </div>
 
 </body>
 </html>
