@@ -4,14 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <title>Tableau des scores</title>
+
+    <style>
+
+        body {
+            background-color: #20232a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-top: 40px;
+        }
+
+        .equipes {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .equipe {
+            background-color: #343a40;
+            padding: 30px;
+            border-radius: 15px;
+            width: 250px;
+        }
+
+        .score {
+            font-size: 70px;
+            font-weight: bold;
+            margin: 20px;
+        }
+
+    </style>
+
 </head>
 
 <body>
 
     <h1>TABLEAU DES SCORES</h1>
 
-    <p>ÉQUIPE PAPI : 0</p>
-    <p>ÉQUIPE MAMIE : 0</p>
+    <div class="equipes">
+
+        <div class="equipe">
+            <h2>ÉQUIPE 1</h2>
+            <p class="score">0</p>
+        </div>
+
+        <div class="equipe">
+            <h2>ÉQUIPE 2</h2>
+            <p class="score">0</p>
+        </div>
+
+    </div>
 
 </body>
 </html>
