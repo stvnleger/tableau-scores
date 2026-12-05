@@ -39,6 +39,25 @@
             margin: 20px;
         }
 
+        button {
+            font-size: 25px;
+            padding: 10px 25px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .ajouter {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .retirer {
+            background-color: #dc3545;
+            color: white;
+        }
+
     </style>
 
 </head>
@@ -51,14 +70,49 @@
 
         <div class="equipe">
             <h2>ÉQUIPE 1</h2>
-            <p class="score">0</p>
+
+            <p class="score" id="score1">0</p>
+
+            <button class="ajouter" onclick="modifierScore(1, 1)">+</button>
+            <button class="retirer" onclick="modifierScore(1, -1)">-</button>
         </div>
 
         <div class="equipe">
             <h2>ÉQUIPE 2</h2>
-            <p class="score">0</p>
+
+            <p class="score" id="score2">0</p>
+
+            <button class="ajouter" onclick="modifierScore(2, 1)">+</button>
+            <button class="retirer" onclick="modifierScore(2, -1)">-</button>
         </div>
 
+    </div>
+
+    <script>
+
+        let scoreEquipe1 = 0;
+        let scoreEquipe2 = 0;
+
+        function modifierScore(equipe, valeur) {
+
+            if (equipe === 1) {
+                scoreEquipe1 = scoreEquipe1 + valeur;
+
+                document.getElementById("score1").textContent = scoreEquipe1;
+            }
+
+            if (equipe === 2) {
+                scoreEquipe2 = scoreEquipe2 + valeur;
+
+                document.getElementById("score2").textContent = scoreEquipe2;
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
     </div>
 
 </body>
